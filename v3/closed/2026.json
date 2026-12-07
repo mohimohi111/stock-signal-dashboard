@@ -1,5 +1,37 @@
 [
   {
+    "code": "4732",
+    "name": "ユー・エス・エス",
+    "win": false,
+    "mode": "MODE A",
+    "entry": 1930.0,
+    "exit_price": 1737.0,
+    "entered_date": "2026-08-05",
+    "exit_date": "2026-12-08",
+    "pnl_pct": -10.0,
+    "recommended_jpy": 75000.0,
+    "recommended_shares": 38,
+    "pnl_yen": -7334.0,
+    "span_pct": 0.22711571675302245,
+    "O": 1737.0
+  },
+  {
+    "code": "4732",
+    "name": "ユー・エス・エス",
+    "win": false,
+    "mode": "MODE B",
+    "entry": 1870.0,
+    "exit_price": 1737.0,
+    "entered_date": "2026-11-06",
+    "exit_date": "2026-12-08",
+    "pnl_pct": -7.112299465240642,
+    "recommended_jpy": 75000.0,
+    "recommended_shares": 40,
+    "pnl_yen": -5320.0,
+    "span_pct": 0.22711571675302245,
+    "O": 1737.0
+  },
+  {
     "code": "8919",
     "name": "カチタス",
     "win": false,
