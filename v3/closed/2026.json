@@ -1,5 +1,37 @@
 [
   {
+    "code": "8306",
+    "name": "三菱UFJフィナンシャル・グループ",
+    "win": false,
+    "mode": "MODE A",
+    "entry": 3389.75,
+    "exit_price": 2966.5,
+    "entered_date": "2026-10-19",
+    "exit_date": "2026-12-17",
+    "pnl_pct": -12.486171546574232,
+    "recommended_jpy": 75000.0,
+    "recommended_shares": 22,
+    "pnl_yen": -9311.5,
+    "span_pct": 0.28535310972526545,
+    "O": 2966.5
+  },
+  {
+    "code": "8316",
+    "name": "三井住友フィナンシャルグループ",
+    "win": false,
+    "mode": "MODE B",
+    "entry": 2980.0,
+    "exit_price": 2869.0,
+    "entered_date": "2026-11-06",
+    "exit_date": "2026-12-17",
+    "pnl_pct": -3.724832214765101,
+    "recommended_jpy": 75000.0,
+    "recommended_shares": 25,
+    "pnl_yen": -2775.0,
+    "span_pct": 0.26524921575461835,
+    "O": 2869.0
+  },
+  {
     "code": "8304",
     "name": "あおぞら銀行",
     "win": false,
