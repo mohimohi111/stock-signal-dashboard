@@ -1,5 +1,37 @@
 [
   {
+    "code": "8233",
+    "name": "髙島屋",
+    "win": false,
+    "mode": "MODE A",
+    "entry": 2310.25,
+    "exit_price": 1955.0,
+    "entered_date": "2026-07-06",
+    "exit_date": "2026-12-17",
+    "pnl_pct": -15.377123687912563,
+    "recommended_jpy": 75000.0,
+    "recommended_shares": 32,
+    "pnl_yen": -11368.0,
+    "span_pct": 0.29647117296222664,
+    "O": 2012.0
+  },
+  {
+    "code": "8593",
+    "name": "三菱HCキャピタル",
+    "win": false,
+    "mode": "MODE A",
+    "entry": 1388.75,
+    "exit_price": 1236.0,
+    "entered_date": "2026-03-09",
+    "exit_date": "2026-12-17",
+    "pnl_pct": -10.999099909991,
+    "recommended_jpy": 75000.0,
+    "recommended_shares": 54,
+    "pnl_yen": -8248.5,
+    "span_pct": 0.247168284789644,
+    "O": 1236.0
+  },
+  {
     "code": "8306",
     "name": "三菱UFJフィナンシャル・グループ",
     "win": false,
@@ -14,6 +46,22 @@
     "pnl_yen": -9311.5,
     "span_pct": 0.28535310972526545,
     "O": 2966.5
+  },
+  {
+    "code": "7936",
+    "name": "アシックス",
+    "win": false,
+    "mode": "MODE B",
+    "entry": 4684.0,
+    "exit_price": 3910.0,
+    "entered_date": "2026-11-13",
+    "exit_date": "2026-12-17",
+    "pnl_pct": -16.524338172502134,
+    "recommended_jpy": 90000.0,
+    "recommended_shares": 19,
+    "pnl_yen": -14706.0,
+    "span_pct": 0.384928716904277,
+    "O": 3928.0
   },
   {
     "code": "8316",
