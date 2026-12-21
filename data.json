@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18 22:29 JST",
+  "updated": "2026-12-22 01:21 JST",
   "watching": [
     {
       "code": "7752",
@@ -4443,83 +4443,7 @@
       "cum_pnl_yen": 81837.07681884768
     }
   ],
-  "whats_new": [
-    {
-      "date": "2026-12-18",
-      "type": "level_up_watching",
-      "mode": "MODE B",
-      "code": "9418",
-      "name": "USEN-NEXT HOLDINGS",
-      "prev_entry": 1786.0,
-      "entry": 1790.0,
-      "prev_tp": 1956.0,
-      "tp": 1964.0
-    },
-    {
-      "date": "2026-12-18",
-      "type": "new_watching",
-      "mode": "MODE B",
-      "code": "4716",
-      "name": "日本オラクル",
-      "entry": 10310.0,
-      "tp": 11035.0,
-      "sl": 9585.0,
-      "recommended_jpy": 75000.0,
-      "recommended_shares": 7
-    },
-    {
-      "date": "2026-12-18",
-      "type": "entered",
-      "mode": "MODE B",
-      "code": "2501",
-      "name": "サッポロホールディングス",
-      "entry": 2100.0,
-      "tp": 2376.0,
-      "sl": 1909.0,
-      "entered_date": "2026-12-18",
-      "recommended_jpy": 75000.0,
-      "recommended_shares": 35
-    },
-    {
-      "date": "2026-12-18",
-      "type": "entered",
-      "mode": "MODE B",
-      "code": "6506",
-      "name": "安川電機",
-      "entry": 4108.0,
-      "tp": 7915.0,
-      "sl": 3099.0,
-      "entered_date": "2026-12-18",
-      "recommended_jpy": 125000.0,
-      "recommended_shares": 30
-    },
-    {
-      "date": "2026-12-18",
-      "type": "entered",
-      "mode": "MODE B",
-      "code": "4324",
-      "name": "電通グループ",
-      "entry": 3504.5,
-      "tp": 4110.0,
-      "sl": 2899.0,
-      "entered_date": "2026-12-04",
-      "recommended_jpy": 100000.0,
-      "recommended_shares": 28
-    },
-    {
-      "date": "2026-12-18",
-      "type": "entered",
-      "mode": "MODE B",
-      "code": "8410",
-      "name": "セブン銀行",
-      "entry": 328.75,
-      "tp": 362.5,
-      "sl": 295.0,
-      "entered_date": "2026-12-18",
-      "recommended_jpy": 75000.0,
-      "recommended_shares": 228
-    }
-  ],
+  "whats_new": [],
   "market_zone": {
     "boundary_near": true,
     "market_score": -3.42,
