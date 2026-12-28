@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25 23:25 JST",
+  "updated": "2026-12-29 02:21 JST",
   "watching": [
     {
       "code": "7752",
@@ -4537,109 +4537,7 @@
       "cum_pnl_yen": 128297.5268188477
     }
   ],
-  "whats_new": [
-    {
-      "date": "2026-12-25",
-      "type": "level_up_watching",
-      "mode": "MODE B",
-      "code": "4543",
-      "name": "テルモ",
-      "prev_entry": 2560.75,
-      "entry": 2581.25,
-      "prev_tp": 2746.5,
-      "tp": 2787.5
-    },
-    {
-      "date": "2026-12-25",
-      "type": "level_up_watching",
-      "mode": "MODE B",
-      "code": "6532",
-      "name": "ベイカレント",
-      "prev_entry": 11294.0,
-      "entry": 11319.0,
-      "prev_tp": 15735.0,
-      "tp": 15785.0
-    },
-    {
-      "date": "2026-12-25",
-      "type": "level_up_watching",
-      "mode": "MODE B",
-      "code": "3635",
-      "name": "コーエーテクモホールディングス",
-      "prev_entry": 1920.5,
-      "entry": 1925.75,
-      "prev_tp": 2122.0,
-      "tp": 2132.5
-    },
-    {
-      "date": "2026-12-25",
-      "type": "level_up_watching",
-      "mode": "MODE B",
-      "code": "4716",
-      "name": "日本オラクル",
-      "prev_entry": 10465.0,
-      "entry": 10490.0,
-      "prev_tp": 11345.0,
-      "tp": 11395.0
-    },
-    {
-      "date": "2026-12-25",
-      "type": "level_up_watching",
-      "mode": "MODE B",
-      "code": "8056",
-      "name": "BIPROGY",
-      "prev_entry": 5148.0,
-      "entry": 5212.0,
-      "prev_tp": 5514.0,
-      "tp": 5642.0
-    },
-    {
-      "date": "2026-12-25",
-      "type": "level_up_watching",
-      "mode": "MODE B",
-      "code": "9418",
-      "name": "USEN-NEXT HOLDINGS",
-      "prev_entry": 1814.0,
-      "entry": 1819.5,
-      "prev_tp": 2012.0,
-      "tp": 2023.0
-    },
-    {
-      "date": "2026-12-25",
-      "type": "level_up_watching",
-      "mode": "MODE B",
-      "code": "8060",
-      "name": "キヤノンマーケティングジャパン",
-      "prev_entry": 4000.0,
-      "entry": 4050.5,
-      "prev_tp": 4463.0,
-      "tp": 4564.0
-    },
-    {
-      "date": "2026-12-25",
-      "type": "new_watching",
-      "mode": "MODE B",
-      "code": "4528",
-      "name": "小野薬品工業",
-      "entry": 2555.75,
-      "tp": 2778.5,
-      "sl": 2333.0,
-      "recommended_jpy": 75000.0,
-      "recommended_shares": 29
-    },
-    {
-      "date": "2026-12-25",
-      "type": "new_watching",
-      "mode": "MODE B",
-      "code": "3765",
-      "name": "ガンホー・オンライン・エンターテイメント",
-      "entry": 2687.5,
-      "tp": 2878.0,
-      "sl": 2497.0,
-      "recommended_jpy": 75000.0,
-      "recommended_shares": 27
-    }
-  ],
+  "whats_new": [],
   "market_zone": {
     "boundary_near": true,
     "market_score": -3.9,
