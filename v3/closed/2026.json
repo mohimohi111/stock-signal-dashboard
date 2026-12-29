@@ -1,5 +1,37 @@
 [
   {
+    "code": "9104",
+    "name": "商船三井",
+    "win": false,
+    "mode": "MODE B",
+    "entry": 2356.333251953125,
+    "exit_price": 2356.333251953125,
+    "entered_date": "2026-12-30",
+    "exit_date": "2026-12-30",
+    "pnl_pct": 0.0,
+    "recommended_jpy": 125000.0,
+    "recommended_shares": 53,
+    "pnl_yen": 0.0,
+    "span_pct": 0.7158129175946548,
+    "O": 4490.0
+  },
+  {
+    "code": "6856",
+    "name": "堀場製作所",
+    "win": false,
+    "mode": "MODE B",
+    "entry": 20550.0,
+    "exit_price": 4120.0,
+    "entered_date": "2026-12-11",
+    "exit_date": "2026-12-30",
+    "pnl_pct": -79.95133819951337,
+    "recommended_jpy": 125000.0,
+    "recommended_shares": 6,
+    "pnl_yen": -98580.0,
+    "span_pct": 1.2296296296296296,
+    "O": 13500.0
+  },
+  {
     "code": "6473",
     "name": "ジェイテクト",
     "win": true,
